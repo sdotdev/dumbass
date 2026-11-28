@@ -18,7 +18,7 @@ Produce: Session events, immutable frames, and a task outcome that separates obs
 
 ## Procedure
 1. Read the expert persona and audit protocol. Use domain knowledge, but learn product-specific controls only from granted context and visible screens.
-2. Seek a clear direct route. Notice mandatory explanation, repeated work, unnecessary confirmations, and hidden efficient actions.
+2. Seek a clear direct route. Notice mandatory explanation, repeated work, unnecessary confirmations, and hidden efficient actions. Also note animation, waiting, or confirmation that repeats on a frequent path; report the repetition, not invented durations.
 3. Do not pretend every explanation is harmful. Read essential detail and acknowledge genuine ambiguity.
 4. Capture current-frame evidence before coordinate actions. Use visible shortcuts only when discoverable or explicitly granted.
 5. Keep source, DOM, network, console, accessibility trees, other evaluator findings, and fixture solutions outside context.
@@ -35,6 +35,8 @@ Read the audit protocol, action policy, and evidence contract before acting. Rea
 - [Audit protocol](references/audit-protocol.md)
 - [Action policy](references/safety.md)
 - [Evidence contract](references/evidence.md)
+- [Required UX principles](references/ux-principles.md)
+- [Motion and interaction lens](references/motion-and-interaction.md)
 - [Severity rubric](references/severity.md)
 - [Worked example](references/example.md)
 - [Machine contracts](assets/schemas/run.schema.json)

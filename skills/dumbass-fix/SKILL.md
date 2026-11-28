@@ -20,7 +20,7 @@ Produce: Scoped local changes, relevant engineering check results, and verificat
 1. Read applicable repository instructions, inspect working-tree state, validate selected finding evidence, and resolve concrete implementation scope. Preserve unrelated edits.
 2. If no plan exists, create a concise finding-to-change plan within the authorized fix task. Do not block routine local implementation on unnecessary confirmation.
 3. Inspect implementation context in this fixer phase. Preserve immutable baseline artifacts and keep code knowledge out of fresh evaluator contexts.
-4. Apply scoped local changes using the host's approved editing mechanism. Follow the existing design system and record persona tradeoffs.
+4. Apply scoped local changes using the host's approved editing mechanism. Follow the existing design system and record persona tradeoffs. Take motion and interaction targets from the bundled lens, honor reduced motion, and verify timing with engineering evidence rather than persona frames.
 5. Run proportionate engineering checks and fresh isolated screenshot-only evaluations of affected tasks and relevant neighboring behavior.
 6. Record resolved, partial, unresolved, or unverified for each finding. Build success alone does not establish UX resolution. Report regressions and actual blockers; external publication remains separately authorized.
 
@@ -35,6 +35,8 @@ Read the audit protocol, action policy, and evidence contract before acting. Rea
 - [Audit protocol](references/audit-protocol.md)
 - [Action policy](references/safety.md)
 - [Evidence contract](references/evidence.md)
+- [Required UX principles](references/ux-principles.md)
+- [Motion and interaction lens](references/motion-and-interaction.md)
 - [Severity rubric](references/severity.md)
 - [Worked example](references/example.md)
 - [Machine contracts](assets/schemas/run.schema.json)

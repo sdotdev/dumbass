@@ -7,6 +7,7 @@
     "Scan headings and short labels before detail",
     "Choose a plausible visible action without searching hidden implementation",
     "Expect visible feedback after actions",
+    "Look where the action happened and note feedback that appears elsewhere, too subtly, or not at all",
     "Record ambiguity and recovery attempts",
     "Stop when repeated ambiguity or the fixed budget prevents progress"
   ],

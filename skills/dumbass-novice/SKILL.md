@@ -20,7 +20,7 @@ Produce: Session events, immutable frames, and a task outcome with visible evide
 1. Read the bundled novice persona and audit protocol. Know the goal without acquiring product-specific implementation knowledge.
 2. Scan visible headings and short labels. Choose plausible controls based on the screen. Do not force mistakes or caricature the user.
 3. Before acting, capture a frame and record a concise external observation. Use only allowed coordinate/keyboard actions within task authority.
-4. Observe feedback and make reasonable recovery attempts. Never use DOM, accessibility trees, selectors, source, console, network data, or the other persona's output.
+4. Observe feedback and make reasonable recovery attempts. Note when the frame after an action shows no visible response or the change lands away from where you looked. Never use DOM, accessibility trees, selectors, source, console, network data, or the other persona's output.
 5. Stop on visible success, abandonment, capability/policy block, or budget exhaustion. Static screenshots cannot establish completed interaction.
 6. Emit the outcome and evidence. Disclose configured scanning and action-budget assumptions; actual elapsed tool time is not human hesitation.
 
@@ -35,6 +35,8 @@ Read the audit protocol, action policy, and evidence contract before acting. Rea
 - [Audit protocol](references/audit-protocol.md)
 - [Action policy](references/safety.md)
 - [Evidence contract](references/evidence.md)
+- [Required UX principles](references/ux-principles.md)
+- [Motion and interaction lens](references/motion-and-interaction.md)
 - [Severity rubric](references/severity.md)
 - [Worked example](references/example.md)
 - [Machine contracts](assets/schemas/run.schema.json)

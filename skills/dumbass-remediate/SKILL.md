@@ -19,7 +19,7 @@ Produce: remediation.json and a readable plan that map every change to findings 
 ## Procedure
 1. Validate finding provenance and selection. Missing evidence becomes a validation question, not a silently accepted implementation requirement.
 2. Inspect relevant repository/design-system context only in this remediation phase. Do not leak it back into baseline evaluator contexts.
-3. Propose the smallest coherent change for each selected finding. Specify user-visible behavior, affected paths, dependencies, and alternatives when consequential.
+3. Propose the smallest coherent change for each selected finding. Specify user-visible behavior, affected paths, dependencies, and alternatives when consequential. For motion, loading, input, and feedback findings, draw targets from the motion and interaction lens and respect reduced motion.
 4. Describe novice/expert tradeoffs. Prefer visible affordances and optional detail where permanent explanation would burden experts.
 5. Write observable acceptance criteria and fresh screenshot-only task verification alongside appropriate engineering checks.
 6. Emit the plan with source findings hash, change IDs, selected/deferred status, scope, and explicit authority. Hand off to fixing only when implementation is requested.
@@ -35,6 +35,8 @@ Read the audit protocol, action policy, and evidence contract before acting. Rea
 - [Audit protocol](references/audit-protocol.md)
 - [Action policy](references/safety.md)
 - [Evidence contract](references/evidence.md)
+- [Required UX principles](references/ux-principles.md)
+- [Motion and interaction lens](references/motion-and-interaction.md)
 - [Severity rubric](references/severity.md)
 - [Worked example](references/example.md)
 - [Machine contracts](assets/schemas/run.schema.json)

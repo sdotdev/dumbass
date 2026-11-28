@@ -20,7 +20,7 @@ Produce: The standard audit artifacts with mobile-web limitations and viewport m
 1. Read the web and mobile-web profiles. Record viewport, scale, coordinate space, keyboard capability, orientation support, and emulation limitations.
 2. Freeze concrete mobile tasks and success criteria. Do not label viewport emulation a native app audit.
 3. Run independent novice and expert sessions with reset states. Ground taps and swipes in current frames and known transforms.
-4. Observe overflow, navigation disclosure, sticky controls, keyboard occlusion, input progression, modal dismissal, and back behavior when encountered.
+4. Observe overflow, navigation disclosure, sticky controls, keyboard occlusion, input progression, modal dismissal, and back behavior when encountered. Check drag and swipe alternatives and sheet origin from observed frames; gesture feel and animation timing need a device recording.
 5. Report target geometry in CSS pixels only when transforms support it. Do not infer physical size or real-device ergonomics from screenshot pixels.
 6. Render findings and truthful coverage. Native assistive technology, device performance, and untested orientations remain outside established evidence.
 
@@ -36,6 +36,7 @@ Read the audit protocol, action policy, and evidence contract before acting. Rea
 - [Action policy](references/safety.md)
 - [Evidence contract](references/evidence.md)
 - [Required UX principles](references/ux-principles.md)
+- [Motion and interaction lens](references/motion-and-interaction.md)
 - [Severity rubric](references/severity.md)
 - [Worked example](references/example.md)
 - [Machine contracts](assets/schemas/run.schema.json)

@@ -21,7 +21,7 @@ Produce: The standard audit artifacts with dashboard-specific coverage and evide
 2. Read both bundled web and dashboard profiles. Apply the shared audit protocol; do not infer data correctness from plausible-looking charts.
 3. Record role, date range, timezone, filter state, and starting state when available without leaking hidden context.
 4. Run isolated novice and expert sessions against equivalent states. Exercise only authorized bulk/export/mutation actions.
-5. Observe metric labels, units, filter persistence, table state, loading/error/empty states, and export feedback actually encountered.
+5. Observe metric labels, units, filter persistence, table state, loading/error/empty states, and export feedback actually encountered. Check layout shift while data loads and whether a changed value is visible where the user is looking, using before/after frames; do not infer timing.
 6. Produce validated findings and coverage. Mark unvisited roles, unavailable data truth, and unsupported states untested.
 
 ## Boundaries and failures
@@ -36,6 +36,7 @@ Read the audit protocol, action policy, and evidence contract before acting. Rea
 - [Action policy](references/safety.md)
 - [Evidence contract](references/evidence.md)
 - [Required UX principles](references/ux-principles.md)
+- [Motion and interaction lens](references/motion-and-interaction.md)
 - [Severity rubric](references/severity.md)
 - [Worked example](references/example.md)
 - [Machine contracts](assets/schemas/run.schema.json)

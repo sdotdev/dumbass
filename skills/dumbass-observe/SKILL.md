@@ -21,7 +21,7 @@ Produce: findings.json, coverage.json, report.md, and a validated artifact manif
 2. Mark incomplete or degraded runs explicitly. Static visual assessments cannot prove interaction completion. Reject unsupported successful outcomes.
 3. For each finding, separate visible symptom, persona interpretation, user consequence, recommendation, and observable acceptance criteria.
 4. Link every finding to exact frame/session evidence, with event ID when available. Merge duplicates only when the same interaction supports it.
-5. Use the severity rubric; confidence is independent. Preserve novice/expert disagreement and useful successful behavior.
+5. Use the severity rubric; confidence is independent. Preserve novice/expert disagreement and useful successful behavior. Downgrade to not-observable any motion or timing claim lacking the frame pair and event the motion and interaction lens requires, and drop polish-class claims with no task consequence.
 6. Render the bundled report template. State tested scope, blocked/untested states, simulated-persona limitations, and optional diagnostic provenance. Do not introduce unsupported statistics or conformance claims.
 
 ## Boundaries and failures
@@ -36,6 +36,7 @@ Read the audit protocol, action policy, and evidence contract before acting. Rea
 - [Action policy](references/safety.md)
 - [Evidence contract](references/evidence.md)
 - [Required UX principles](references/ux-principles.md)
+- [Motion and interaction lens](references/motion-and-interaction.md)
 - [Severity rubric](references/severity.md)
 - [Worked example](references/example.md)
 - [Machine contracts](assets/schemas/run.schema.json)
