@@ -1,5 +1,7 @@
 <h1 align="center">Dumbass UX</h1>
 
+<p align="center"><img src="docs/assets/characters/hero.png" alt="The three characters together: Dumbass, a cobalt-blue teardrop peering around curiously; the Controller, a pale silver-blue rounded block, waiting calmly behind them; and Smartass, a dark ink cylinder with an impatient squint." width="600"></p>
+
 <p align="center"><b>Two AI testers who only know what's on screen.<br>They get confused so your users don't have to.</b></p>
 
 <p align="center">
@@ -28,6 +30,8 @@ No source code. No DOM. No "well, I know where that button is because I wrote it
 
 ## Your team can't see your own UX problems
 
+<img src="docs/assets/characters/dumbass-confused.png" align="right" width="96" alt="Dumbass, the blue teardrop, tilting its head in confusion.">
+
 You built it, so you know where everything is. That's the bug. Some greatest hits:
 
 - 🛒 The checkout that reveals shipping on the very last step.
@@ -40,7 +44,7 @@ You stopped noticing these months ago. Dumbass never knew them, and Smartass has
 
 ## Meet the pair
 
-|  | **Dumbass** | **Smartass** |
+|  | <img src="docs/assets/characters/dumbass.png" width="140" alt="Dumbass: a cobalt-blue teardrop with two ink eyes, looking up and around, curious."><br>**Dumbass** | <img src="docs/assets/characters/smartass.png" width="140" alt="Smartass: a dark ink cylinder with two pale eyes, squinting impatiently."><br>**Smartass** |
 | --- | --- | --- |
 | **Starting condition** | Knows the goal. Knows nothing about your product. A little distracted. | Knows the domain cold. Knows nothing about your product. In a hurry. |
 | **Hunts for** | Unclear labels, weak signposting, hidden state, no way back | Forced tutorials, repeated confirmations, slow paths, missing shortcuts |
@@ -49,11 +53,15 @@ You stopped noticing these months ago. Dumbass never knew them, and Smartass has
 
 **Why two?** Because a fix that rescues one can annoy the other. A tooltip saves Dumbass and slows Smartass. The report keeps that disagreement instead of averaging it away, and tests optional remedies, not permanent explanations.
 
+<img src="docs/assets/characters/controller.png" align="right" width="130" alt="The Controller: a pale silver-blue rounded block with two ink eyes, glancing down as it checks the evidence.">
+
 **About the names.** They describe what each tester *knows about your product*, nothing else. Same model, same ability: one is told to forget what a first-timer couldn't know, the other to be impatient like a daily user. No person is ever called either, reports critique interfaces and never users, and the method assigns no intelligence labels to anyone. The thinking is in [product and ethics](docs/product-and-ethics.md).
 
 **Both are screenshot-only.** Source code, DOM, accessibility trees, selectors, console output and each other's notes never reach them. Anything the renderer knows stays with the controller.
 
 ## See it work
+
+<img src="docs/assets/characters/dumbass-surprised.png" align="right" width="96" alt="Dumbass, the blue teardrop, wide-eyed with surprise.">
 
 This is real output, not a mockup. The screenshot is a deliberately defective page from this repo's own test corpus, audited from the image alone (a static run: nothing was clicked, and the report says so).
 
@@ -131,6 +139,8 @@ flowchart LR
   G -.->|only if you ask| H["Fix<br/>implement + re-test"]
 ```
 
+<img src="docs/assets/characters/controller-check.png" align="right" width="96" alt="The Controller, the silver-blue block, squinting thoughtfully while it checks.">
+
 - **The task is frozen first**, so nobody tunes it to the result.
 - **Each tester gets its own context** and an equivalent starting state. If your host can't isolate them, the report says the run wasn't independent.
 - **The observer is the skeptic.** It recomputes hashes, rejects a "completed" that was never exercised, drops claims a pixel can't support (WCAG conformance, screen-reader behavior), and writes down what it threw away and why.
@@ -198,6 +208,8 @@ Counted from the repository itself. Run `npm run stats` to reproduce them.
 
 ## The tradeoff note
 
+<img src="docs/assets/characters/smartass-squint.png" align="right" width="96" alt="Smartass, the ink cylinder, giving a skeptical squint.">
+
 Straight talk, because a README that only brags isn't worth trusting:
 
 - **Simulated testers are not user research.** Dumbass and Smartass are an AI's simulation of two starting conditions, a first-time visitor and a daily user, not measurements of any real person. Use them to find what to test, then test with people. Reports never invent conversion effects, population percentages or human timings.
@@ -240,5 +252,7 @@ npm run test:browser      # real-browser checks (needs Playwright's Chromium)
 ```
 
 Start with [methodology](docs/methodology.md), [architecture](docs/architecture.md), [privacy](docs/privacy.md), the [safety and action policy](docs/safety-and-actions.md) and the [protocol](protocol/README.md). Contributions that make it safer, clearer or easier to use are welcome: see [CONTRIBUTING](CONTRIBUTING.md) and [SECURITY](SECURITY.md).
+
+<p align="center"><img src="docs/assets/characters/pair-happy.png" alt="Dumbass and Smartass side by side, both smiling with happy, closed-arc eyes." width="360"></p>
 
 Apache-2.0. Built for people who would rather hear "I couldn't find the price" from a screenshot than from a churned customer.
