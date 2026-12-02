@@ -198,7 +198,7 @@ Counted from the repository itself. Run `npm run stats` to reproduce them.
 | **4** | mobile targets: iOS, Android, React Native, mobile web |
 | **7** | capture methods, each limited to the classifications it can genuinely support |
 | **7** | evidence classifications, one of them explicitly *approximate* |
-| **8** | UX principles every audit has to consider |
+| **11** | UX principles every audit has to consider |
 | **4** | severity levels, with confidence scored independently |
 | **12** | machine-checked protocol schemas (JSON Schema 2020-12) |
 | **8** | named failure codes, so a blocked run says why |

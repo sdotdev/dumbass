@@ -40,7 +40,7 @@
             "type": "array",
             "items": {
               "type": "string",
-              "enum": ["information-scent", "cognitive-load", "affordance-and-status", "error-prevention-and-recovery", "progressive-disclosure-and-efficiency", "accessibility-visible-evidence", "ai-trust-and-control", "domain-specific"]
+              "enum": ["information-scent", "cognitive-load", "affordance-and-status", "error-prevention-and-recovery", "progressive-disclosure-and-efficiency", "accessibility-visible-evidence", "ai-trust-and-control", "visual-stability", "motion-and-transitions", "direct-manipulation-and-targets", "domain-specific"]
             },
             "uniqueItems": true,
             "minItems": 1

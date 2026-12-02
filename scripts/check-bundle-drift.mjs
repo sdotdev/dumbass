@@ -12,6 +12,8 @@ const mappings = [
 ];
 const directFiles = [
   ["protocol/ux-principles.md", "references/ux-principles.md"],
+  ["protocol/motion-and-interaction.md", "references/motion-and-interaction.md"],
+  ["protocol/audit-protocol.md", "references/audit-protocol.md"],
   ["protocol/templates/report.md", "assets/report-template.md"],
   ["protocol/templates/remediation.md", "assets/remediation-template.md"],
 ];

@@ -8,10 +8,15 @@
     "Navigation and wayfinding",
     "Forms, validation, and recovery",
     "Loading, empty, error, and success feedback",
-    "Reversible decisions and clear consequences"
+    "Reversible decisions and clear consequences",
+    "Layout stability and loading-state shape",
+    "Transition origin, orientation, and dismissal",
+    "Undo versus confirmation for reversible actions",
+    "Visible response after each action"
   ],
   "limitations": [
     "Only observed states can support findings",
-    "Screenshots alone cannot establish accessibility conformance"
+    "Screenshots alone cannot establish accessibility conformance",
+    "Motion timing, easing, interruptibility, and reduced-motion behavior need a timestamped recording or emulated setting"
   ]
 }

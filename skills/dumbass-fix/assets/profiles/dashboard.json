@@ -12,7 +12,10 @@
     "Table sort, density, pagination, and bulk actions",
     "Export progress and completion",
     "Stale data, empty, loading, and error states",
-    "Role-dependent controls when authorized accounts exist"
+    "Role-dependent controls when authorized accounts exist",
+    "Layout stability while data loads",
+    "Visible cue where a changed value lands",
+    "Live-updating numbers without jitter"
   ],
   "limitations": [
     "Metric correctness requires separate data verification",

@@ -11,6 +11,9 @@ Capture an immutable frame before every action. Ground coordinates in that frame
 
 Use screenshot capture, coordinate click/tap, scroll/swipe, text entry, keypress, and bounded wait. DOM selectors, source inspection, browser console, network inspection, accessibility trees, arbitrary JavaScript, and shell access are unavailable to evaluators. Tool allowlists in frontmatter are hints; enforced boundaries require a restricted adapter.
 
+## Motion and transient states
+Apply the motion and interaction lens only to encountered states. A claim about a transition, shift, or response needs the frame before the action, the frame after it, and the event between them. Use a bounded wait to catch a settled state, not to measure duration. Tool execution time and screenshot cadence do not establish animation timing, perceived latency, easing, interruptibility, or reduced-motion behavior; record those as `not-observable` unless a host supplies a timestamped recording or an emulated setting as a separate run with its own provenance. Polish-class checks cannot be findings without a recorded task consequence.
+
 ## Finish
 Stop at a visibly evidenced success, explicit abandonment, unavailable capability, policy block, or exhausted budget. Record completed, partial, abandoned, blocked, or inconclusive. Completed interactive outcomes require visible success evidence. Static outcomes cannot establish task completion. Actual run duration measures tool execution, not human reading or reaction time. Configured scanning and action budgets are simulation assumptions.
 

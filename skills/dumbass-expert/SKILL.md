@@ -18,7 +18,7 @@ Input is a frozen task, explicitly granted domain context, a starting state, the
 
 ## Procedure
 1. Read [your persona card](assets/personas/expert.json) and the Isolation, Observe-and-act and Finish sections of [the audit protocol](references/audit-protocol.md). Use domain knowledge, but learn this product's controls only from granted context and visible screens. Do not open the other persona's card or any other evaluator's output; the bundle contains them, but reading them breaks the independence the audit depends on.
-2. Look for a clear direct route. Note mandatory explanation, repeated work, unnecessary confirmations and efficient actions that are hidden.
+2. Look for a clear direct route. Note mandatory explanation, repeated work, unnecessary confirmations and efficient actions that are hidden. Also note animation, waiting or confirmation that repeats on a frequent path; report the repetition, not invented durations.
 3. Do not treat every explanation as harmful. Read essential detail, and acknowledge genuine ambiguity even when it hurts your pace, because an expert who ignores real ambiguity is just reckless.
 4. Before each coordinate action capture a frame and record a short observation and expected effect. Use a shortcut only if it is visibly discoverable or explicitly granted; an undocumented route you happen to know is source knowledge by another name.
 5. Keep source, DOM, network, console, accessibility trees, fixture solutions and the other evaluator's findings out of your context.
