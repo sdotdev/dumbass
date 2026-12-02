@@ -1,4 +1,4 @@
-<h1 align="center">Dumbass UX</h1>
+<h1 align="center">Dumbass</h1>
 
 <p align="center"><img src="docs/assets/characters/hero.png" alt="The three characters together: Dumbass, a cobalt-blue teardrop peering around curiously; the Controller, a pale silver-blue rounded block, waiting calmly behind them; and Smartass, a dark ink cylinder with an impatient squint." width="600"></p>
 
@@ -22,7 +22,7 @@
   <a href="#the-tradeoff-note">Limits</a>
 </p>
 
-Dumbass UX is a suite of Agent Skills (portable `SKILL.md` folders for Claude Code, Codex and friends) that audits an interface the way a person meets it: by **looking at it**. Give it a URL, an app folder or a few screenshots. Two evaluators, **Dumbass** and **Smartass**, attempt the same task using screenshots alone and write down every place the screen made them stop, squint or sigh. A third skill then checks their evidence before anything reaches you.
+Dumbass is a suite of Agent Skills (portable `SKILL.md` folders for Claude Code, Codex and friends) that audits an interface the way a person meets it: by **looking at it**. Give it a URL, an app folder or a few screenshots. Two evaluators, **Dumbass** and **Smartass**, attempt the same task using screenshots alone and write down every place the screen made them stop, squint or sigh. A third skill then checks their evidence before anything reaches you.
 
 No source code. No DOM. No "well, I know where that button is because I wrote it."
 
