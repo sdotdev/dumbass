@@ -38,6 +38,12 @@ Skill instructions were revised after an audit. Prompt changes need evaluation (
 - `tests/skills.test.mjs` validates every worked-example artifact against the protocol schemas, pins the playbook and evaluator-isolation decisions, and checks that the mobile audit skill runs on its own and asks before installing, editing or sending code anywhere.
 - `evals/skill-cases/` holds four behavior cases in skill-creator format.
 
+### Motion and interaction lens
+
+- Added the motion and interaction lens: 39 motion, feedback, input, and loading checks with evidence classes (single frame, frame sequence, timing, environment, polish) and remediation targets.
+- Added principle IDs `visual-stability`, `motion-and-transitions`, and `direct-manipulation-and-targets` to the findings and coverage schemas. The change is additive; existing artifacts remain valid.
+- Extended the web, dashboard, and mobile-web profiles and both persona cards, and bundled the lens into every skill.
+
 ### Evidence and limits
 
 - Four static-input cases, one run per configuration: the original and revised skills both pass every assertion (29 of 29 each). This shows no regression; it does not show improvement.

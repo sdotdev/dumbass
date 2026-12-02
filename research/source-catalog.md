@@ -15,6 +15,13 @@ This catalog anchors the visual audit rubric in established usability, accessibi
 | S7 | Norman, D. A. *The Design of Everyday Things: Revised and Expanded Edition* (2013). | Affordances, signifiers, mapping, feedback, and conceptual models. A visible signifier may suggest an action but cannot establish that the action works. | https://www.basicbooks.com/titles/don-norman/the-design-of-everyday-things/9780465050659/ |
 | S8 | Amershi, S. et al. “Guidelines for Human-AI Interaction.” *Proceedings of CHI 2019* (2019). | Human-AI interaction guidance across initial interaction, during interaction, errors, and over-time behavior; particularly expectation-setting, communicating uncertainty, feedback/control, and correction. | https://doi.org/10.1145/3290605.3300233 |
 | S9 | NIST, *Artificial Intelligence Risk Management Framework (AI RMF 1.0)* (2023). | Governance and risk context for trustworthy AI systems. It is a system-level risk framework, not a screen-level usability checklist. | https://doi.org/10.6028/NIST.AI.100-1 |
+| S10 | Nielsen, “Response Times: The 3 Important Limits” and “Progress Indicators Make a Slow System Less Painful”; Nielsen Norman Group on skeleton screens and progressive disclosure | The 0.1s, 1s, and 10s limits; when to use a spinner, skeleton, or progress bar; keeping disclosure to about two levels. Thresholds are guidance, not measurements of any screen. | https://www.nngroup.com/articles/response-times-3-important-limits/ |
+| S11 | Google, “Cumulative Layout Shift (CLS)” on web.dev | 0.1 or less is good and over 0.25 is poor. Requires measurement in a running page; a screenshot cannot establish a score. | https://web.dev/articles/cls |
+| S12 | W3C, WCAG 2.2 SC 2.5.7 Dragging Movements and SC 2.3.3 Animation from Interactions; the `prefers-reduced-motion` media feature | Single-pointer alternative to dragging; motion triggered by interaction can be disabled. Neither is observable from a screenshot alone. | https://www.w3.org/TR/WCAG22/#dragging-movements |
+| S13 | Apple, *Human Interface Guidelines* (layout, gestures, motion); Google, *Material Design 3* (touch targets, snackbars, scrims, motion) | 44 by 44pt and 48 by 48dp target sizes, snackbar durations, scrim opacity, and easing and duration conventions. Platform guidance, not universal law. | https://developer.apple.com/design/human-interface-guidelines/ and https://m3.material.io/ |
+| S14 | Doherty, W. J. & Thadani, A. J. *The Economic Value of Rapid Response Time* (IBM, 1982); Harrison, C. et al. “Rethinking the Progress Bar.” *UIST 2007* | Sub-400ms response and progress that accelerates toward the end feeling shorter. Findings come from specific lab contexts. | https://doi.org/10.1145/1294211.1294231 |
+| S15 | Hick (1952); Fitts (1954); von Restorff (1933); Kahneman et al. (1993) on peak-end | Choice time, target acquisition, isolation effect, and peak-end memory. Used here as design lenses, not predictors of a given interface's results. | https://doi.org/10.1080/17470215208416600 |
+| S16 | Library documentation: Sonner (toast defaults), Floating UI `safePolygon`, Motion (inertia defaults, `layoutId`), Radix (transform-origin variables), jQuery menu-aim | Concrete default values quoted in the motion and interaction lens. Defaults of a library are conventions that may change between versions. | https://sonner.emilkowal.ski/ and https://floating-ui.com/ and https://motion.dev/ |
 
 ## How to apply these sources
 
@@ -24,6 +31,7 @@ This catalog anchors the visual audit rubric in established usability, accessibi
 - Use S6 for information scent: assess whether visible cues let a person predict what a link, heading, or action will provide.
 - Use S7 to distinguish perceived affordance/signifier from actual behavior.
 - Use S8 for AI-specific interface expectations and user control. Use S9 for broader risk framing, not for scoring a page.
+- Use S10 to S16 only for the motion and interaction lens. Their numbers are remediation starting points. An audit may not report a finding because a value falls outside a number, and may not claim timing, easing, or layout-shift scores from screenshots.
 
 ## Persona language and inclusion
 

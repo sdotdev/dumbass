@@ -11,7 +11,10 @@
     "Input mode and visible validation",
     "Touch-target ambiguity and modal dismissal",
     "Safe-area and orientation behavior where supported",
-    "Gesture discoverability"
+    "Gesture discoverability",
+    "Drag and swipe alternatives",
+    "Sheet and modal origin and dismissal",
+    "Target size and spacing for frequent actions"
   ],
   "limitations": [
     "Emulation is not native iOS or Android testing",

@@ -27,7 +27,7 @@ Write artifacts under `.dumbass-runs/<run_id>/` (already gitignored): `manifest.
 1. Resolve the target, concrete tasks, success criteria, authorized origins, starting state, action policy and budgets. Use profile `web` unless a variant is selected. Start from [assets/example-run.json](assets/example-run.json). Concrete tasks matter because "is this page good?" gives evaluators nothing to attempt.
 2. Record capabilities honestly. With a screenshot and action adapter, run interactive; with only images, run a disclosed static assessment; with neither, stop with `CAPABILITY_MISSING`. A static run can critique what is visible but cannot show that anything worked.
 3. Freeze the manifest before evaluating so nobody can tune the task to the result. Give each evaluator only its task, granted context, persona card and screens.
-4. Follow [the audit protocol](references/audit-protocol.md): capture an immutable frame before each action, record blocked actions and budget limits, and keep source, DOM and the other persona's output out of evaluator context.
+4. Follow [the audit protocol](references/audit-protocol.md): capture an immutable frame before each action, record blocked actions and budget limits, and keep source, DOM and the other persona's output out of evaluator context. Apply [the motion and interaction lens](references/motion-and-interaction.md) to the states you encounter, and record timing and environment checks as not observable instead of passing them.
 5. Pass the artifacts to `dumbass-observe` (or follow its steps) to validate references and hashes, preserve disagreements, rank by task consequence and render the report.
 6. Return the report location, principal findings and limitations. Fixing is a separate request.
 

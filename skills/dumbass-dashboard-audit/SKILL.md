@@ -26,7 +26,7 @@ Input is a dashboard URL or screenshots, concrete analytical or admin tasks, the
 2. Read both the [web](assets/profiles/web.json) and [dashboard](assets/profiles/dashboard.json) profiles and apply [the audit protocol](references/audit-protocol.md).
 3. Record role, date range, timezone, filter state and starting state when available, without leaking hidden context to the evaluators.
 4. Run isolated novice and expert sessions against equivalent states. Exercise only the bulk, export or mutation actions the manifest authorizes.
-5. Observe what is actually encountered: metric labels and units, filter persistence, table state, loading, error and empty states, export feedback.
+5. Observe what is actually encountered: metric labels and units, filter persistence, table state, loading, error and empty states, export feedback. Check layout shift while data loads and whether a changed value is visible where the user is looking, using before and after frames; do not infer timing.
 6. Hand the artifacts to `dumbass-observe` (or follow its steps) and report validated findings and coverage. Roles you did not visit, states you did not reach, and anything that depends on knowing the true data are untested.
 
 ## What you can and cannot conclude
