@@ -1,4 +1,4 @@
-<h1 align="center">Dumbass</h1>
+<h1 align="center">Dumbass (v0.1.0)</h1>
 
 <p align="center"><img src="docs/assets/characters/hero.png" alt="The three characters together: Dumbass, a cobalt-blue teardrop peering around curiously; the Controller, a pale silver-blue rounded block, waiting calmly behind them; and Smartass, a dark ink cylinder with an impatient squint." width="600"></p>
 
