@@ -1,4 +1,4 @@
-# Dumbass portable skills
+# Dumbass UX portable skills
 
 This bundle contains eight self-contained Agent Skills. Install all of them into a host-compatible skills directory:
 
